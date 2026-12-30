@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ovh.franperez.familyapp.dev",
+      "sha256_cert_fingerprints": [
+        "BD:DF:0C:50:57:F4:40:FF:86:4D:10:72:5C:35:92:35:A7:5B:B8:74:9D:26:08:41:24:9B:45:E6:4A:89:88:7A"
+      ]
+    }
+  }
+]
